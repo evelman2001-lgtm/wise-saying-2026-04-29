@@ -20,6 +20,6 @@ public class controllor {
                     .contains("==명언 앱==");
         }
 
-        // ...
+
     }
 }
