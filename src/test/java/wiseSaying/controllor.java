@@ -31,7 +31,5 @@ public class controllor {
             assertThat(out)
                     .contains("명령 )");
         }
-
-
     }
 }
