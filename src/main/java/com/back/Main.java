@@ -13,6 +13,9 @@ public class Main {
         public void run() {
 
             System.out.println("==명언 앱==");
+            new Scanner(System.in);
+            System.out.println("명령 )");
+
         }
     }
 }
